@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <header class="navbar">
+    <div class="logo">Karthikeyan<span>.</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tagline">Full Stack Developer</p>
+        <h1>Hi, I'm <span class="accent">Karthikeyan</span></h1>
+        <p class="hero-text">
+          I build end-to-end web applications with clean code, modern UI, and scalable backend architectures.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-photo-card">
+        <div class="photo-border">
+          <!-- Replace "me.jpg" with your actual photo file -->
+          <img src="C:\Users\MADASAMY\Desktop\portfolio 2\img\KARTHIKEYAN_M(110)_PHOTO.jpg" alt="My Photo" class="hero-photo" />
+        </div>
+
+
+        
+        <div class="hero-info-chip">
+          <span class="dot"></span>
+          Open to Full Stack Roles
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">
+        A developer who enjoys building modern, responsive, and efficient web applications.
+      </p>
+      <div class="about-grid">
+        <p>
+          I'm a full stack developer with experience in creating web applications from concept to deployment.
+          I enjoy working across the stack — designing pixel-perfect UI, writing clean frontend logic,
+          and building robust APIs and databases on the backend.
+        </p>
+        <p>
+          I focus on writing maintainable code, following best practices, and always learning new tools
+          and technologies to improve performance and developer experience.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Technologies I work with</p>
+
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>React / Next.js</li>
+            <li>Responsive UI, Flexbox & Grid</li>
+            <li>Bootstrap / Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js, Express.js</li>
+            <li>RESTful APIs</li>
+            <li>MongoDB / SQL</li>
+            <li>Authentication & JWT</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Others</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>Postman</li>
+            <li>VS Code</li>
+            <li>Basic CI/CD & Deployment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Some things I've built</p>
+
+      <div class="projects-grid">
+        <div class="card project-card">
+          <h3>E-Commerce Store</h3>
+          <p>
+            Full stack e-commerce app with product listing, cart, and checkout.
+            Built with React, Node.js, and MongoDB.
+          </p>
+          <p class="tech">Tech: React, Node.js, Express, MongoDB</p>
+          <a href="#" class="project-link">View Code</a>
+        </div>
+
+        <div class="card project-card">
+          <h3>Portfolio Website</h3>
+          <p>
+            Responsive personal portfolio to showcase projects and skills with a futuristic design.
+          </p>
+          <p class="tech">Tech: HTML, CSS, JavaScript</p>
+          <a href="#" class="project-link">View Code</a>
+        </div>
+
+        <div class="card project-card">
+          <h3>Task Manager API</h3>
+          <p>
+            REST API for managing tasks with user authentication and CRUD operations.
+          </p>
+          <p class="tech">Tech: Node.js, Express, MongoDB</p>
+          <a href="#" class="project-link">View Code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-subtitle">Some of my completed courses</p>
+
+      <div class="cert-grid">
+        <div class="card cert-card">
+          <h3>Full Stack Web Development</h3>
+          <p>XYZ Academy • 2024</p>
+        </div>
+        <div class="card cert-card">
+          <h3>JavaScript & React</h3>
+          <p>Online Course • 2023</p>
+        </div>
+        <div class="card cert-card">
+          <h3>Backend with Node.js</h3>
+          <p>Online Course • 2023</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Let's build something together</p>
+
+      <div class="contact-box card">
+        <p>Email: <a href="mailto:karthi1120068@email.com">karthi1120068@email.com</a></p>
+        <p>GitHub: <a href="https://github.com/karthi-2006-11" target="_blank">github.com/karthi-2006-11</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/karthikeyan-m-557a86326" target="_blank">My LinkedIn Profile</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Karthikeyan • Full Stack Developer</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
